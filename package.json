@@ -26,6 +26,14 @@
   ],
   "author": "MH Taherii",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MHTAHERII/codex-rtl.git"
+  },
+  "homepage": "https://github.com/MHTAHERII/codex-rtl#readme",
+  "bugs": {
+    "url": "https://github.com/MHTAHERII/codex-rtl/issues"
+  },
   "files": [
     "bin",
     "README.md"

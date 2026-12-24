@@ -18,9 +18,17 @@ This CLI tool injects an RTL engine into Codex's Electron core (`app.asar`), add
 
 ## Usage
 
-Make sure [Node.js](https://nodejs.org) (v18+) is installed, then run:
+Make sure [Node.js](https://nodejs.org) (v18+) is installed, then run directly via `npx`:
 
 ```bash
+npx github:MHTAHERII/codex-rtl
+```
+
+Or clone and run locally:
+
+```bash
+git clone https://github.com/MHTAHERII/codex-rtl.git
+cd codex-rtl
 npm install
 node ./bin/index.js
 ```
