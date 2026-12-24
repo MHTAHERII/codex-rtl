@@ -1,11 +1,11 @@
 {
-  "name": "codex-rtl",
+  "name": "codex-smart-rtl",
   "version": "1.0.0",
   "description": "A smart RTL (Right-to-Left) patcher with floating UI settings for the OpenAI Codex desktop application.",
   "main": "./bin/index.js",
   "type": "module",
   "bin": {
-    "codex-rtl": "./bin/index.js"
+    "codex-smart-rtl": "./bin/index.js"
   },
   "scripts": {
     "start": "node ./bin/index.js",

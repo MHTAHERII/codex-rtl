@@ -254,7 +254,7 @@ function printPermissionHelp(asarPath) {
             console.error(yellow('Codex is installed inside C:\\Program Files\\WindowsApps, which is protected by TrustedInstaller.'));
             console.error(yellow('You have two options on Windows:'));
             console.error(yellow('  1) Copy the Codex "app" folder to a user-writable directory (e.g. %LOCALAPPDATA%\\Codex-RTL\\app),'));
-            console.error(yellow('     run: npx codex-rtl --path "%LOCALAPPDATA%\\Codex-RTL\\app\\resources\\app.asar"'));
+            console.error(yellow('     run: npx codex-smart-rtl --path "%LOCALAPPDATA%\\Codex-RTL\\app\\resources\\app.asar"'));
             console.error(yellow('     and launch Codex.exe from that folder.'));
             console.error(yellow('  2) Or run PowerShell as Administrator after granting write permissions to the package folder.\n'));
         } else {
@@ -270,7 +270,7 @@ function printPermissionHelp(asarPath) {
 }
 
 function printHelp() {
-    console.log(`Usage: codex-rtl [options]\n`);
+    console.log(`Usage: codex-smart-rtl [options]\n`);
     console.log('Options:');
     console.log('  --check          Verify Codex app.asar compatibility and patch status (read-only)');
     console.log('  --restore        Restore original Codex app.asar from backup (.bak)');

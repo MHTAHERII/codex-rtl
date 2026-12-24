@@ -21,16 +21,13 @@ This CLI tool injects an RTL engine into Codex's Electron core (`app.asar`), add
 Make sure [Node.js](https://nodejs.org) (v18+) is installed, then run directly via `npx`:
 
 ```bash
-npx github:MHTAHERII/codex-rtl
+npx codex-smart-rtl
 ```
 
-Or clone and run locally:
+Or run directly from GitHub:
 
 ```bash
-git clone https://github.com/MHTAHERII/codex-rtl.git
-cd codex-rtl
-npm install
-node ./bin/index.js
+npx github:MHTAHERII/codex-rtl
 ```
 
 ### CLI Options
@@ -53,9 +50,9 @@ You can either:
 ### macOS / Linux
 
 ```bash
-sudo node ./bin/index.js
+sudo npx codex-smart-rtl
 # Restore:
-sudo node ./bin/index.js --restore
+sudo npx codex-smart-rtl --restore
 ```
 
 ---
@@ -82,19 +79,19 @@ sudo node ./bin/index.js --restore
 بدون نیاز به دانلود یا کلون کردن پروژه، کافیست مطمئن شوید [Node.js](https://nodejs.org) نصب است و دستور زیر را در ترمینال اجرا کنید:
 
 ```bash
-npx github:MHTAHERII/codex-rtl
+npx codex-smart-rtl
 ```
 
 ### بررسی سازگاری (بدون تغییر فایل)
 
 ```bash
-npx github:MHTAHERII/codex-rtl --check
+npx codex-smart-rtl --check
 ```
 
 ### بازگردانی به حالت اولیه (Uninstall)
 
 ```bash
-npx github:MHTAHERII/codex-rtl --restore
+npx codex-smart-rtl --restore
 ```
 
 > **نکته برای ویندوز (Microsoft Store):** اگر کدکس از Microsoft Store داخل پوشه `WindowsApps` نصب شده و خطای دسترسی گرفتید، می‌توانید پوشه `app` را به یک مسیر دلخواه کپی کنید و با `--path` پچ بزنید، یا PowerShell را با دسترسی Administrator و مجوز نوشتن اجرا کنید.
