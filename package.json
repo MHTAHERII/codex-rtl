@@ -5,7 +5,7 @@
   "main": "./bin/index.js",
   "type": "module",
   "bin": {
-    "codex-smart-rtl": "./bin/index.js"
+    "codex-smart-rtl": "bin/index.js"
   },
   "scripts": {
     "start": "node ./bin/index.js",
@@ -28,7 +28,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/MHTAHERII/codex-rtl.git"
+    "url": "git+https://github.com/MHTAHERII/codex-rtl.git"
   },
   "homepage": "https://github.com/MHTAHERII/codex-rtl#readme",
   "bugs": {
