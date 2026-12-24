@@ -1,0 +1,40 @@
+{
+  "name": "codex-rtl",
+  "version": "1.0.0",
+  "description": "A smart RTL (Right-to-Left) patcher with floating UI settings for the OpenAI Codex desktop application.",
+  "main": "./bin/index.js",
+  "type": "module",
+  "bin": {
+    "codex-rtl": "./bin/index.js"
+  },
+  "scripts": {
+    "start": "node ./bin/index.js",
+    "check": "node ./bin/index.js --check",
+    "restore": "node ./bin/index.js --restore"
+  },
+  "keywords": [
+    "codex",
+    "openai",
+    "rtl",
+    "persian",
+    "farsi",
+    "arabic",
+    "hebrew",
+    "patcher",
+    "electron",
+    "vazirmatn"
+  ],
+  "author": "MH Taherii",
+  "license": "MIT",
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "dependencies": {
+    "@electron/asar": "^4.2.0",
+    "figlet": "^1.11.0",
+    "ora": "^9.4.1",
+    "picocolors": "^1.1.1",
+    "prompts": "^2.4.2"
+  }
+}

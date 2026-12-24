@@ -1,0 +1,5 @@
+node_modules/
+*.bak
+app-extracted-rtl-temp/
+.DS_Store
+Thumbs.db
