@@ -77,13 +77,27 @@ sudo node ./bin/index.js --restore
 - **حفظ چپ‌به‌راست بودن کد و ترمینال**: بلوک‌های کد، کدهای خطی و ترمینال داخلی کاملاً LTR باقی می‌مانند.
 - **کلید میانبر**: با `Alt + R` می‌توانید هر لحظه RTL را خاموش یا روشن کنید.
 
-## اجرا
+## آموزش نصب و اجرا
+
+بدون نیاز به دانلود یا کلون کردن پروژه، کافیست مطمئن شوید [Node.js](https://nodejs.org) نصب است و دستور زیر را در ترمینال اجرا کنید:
 
 ```bash
-npm install
-node ./bin/index.js --check   # بررسی سازگاری (بدون تغییر فایل)
-node ./bin/index.js           # اعمال پچ
-node ./bin/index.js --restore # بازگردانی به حالت اولیه
+npx github:MHTAHERII/codex-rtl
 ```
+
+### بررسی سازگاری (بدون تغییر فایل)
+
+```bash
+npx github:MHTAHERII/codex-rtl --check
+```
+
+### بازگردانی به حالت اولیه (Uninstall)
+
+```bash
+npx github:MHTAHERII/codex-rtl --restore
+```
+
+> **نکته برای ویندوز (Microsoft Store):** اگر کدکس از Microsoft Store داخل پوشه `WindowsApps` نصب شده و خطای دسترسی گرفتید، می‌توانید پوشه `app` را به یک مسیر دلخواه کپی کنید و با `--path` پچ بزنید، یا PowerShell را با دسترسی Administrator و مجوز نوشتن اجرا کنید.
+> **نکته برای مک و لینوکس:** دستور بالا را همراه با `sudo` اجرا کنید.
 
 </div>
